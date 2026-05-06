@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed El-Weshahy — AI Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Lucide icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+</head>
+<body>
+
+  <!-- ===================== CURSOR ===================== -->
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" aria-label="Ahmed El-Weshahy">
+        <span class="logo-bracket">[</span>A.E<span class="logo-bracket">]</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home"        class="nav-link" data-section="home">Home</a></li>
+        <li><a href="#about"       class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education"   class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#experience"  class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#skills"      class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects"    class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#testimonials"class="nav-link" data-section="testimonials">Testimonials</a></li>
+        <li><a href="#certificates"class="nav-link" data-section="certificates">Certs</a></li>
+        <li><a href="#contact"     class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-progress-bar" id="navProgress"></div>
+  </nav>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="home" class="section hero-section">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+
+    <div class="hero-inner">
+      <!-- LEFT: Text -->
+      <div class="hero-text">
+        <p class="hero-greeting reveal-text" style="--delay:0.1s">Hello, I'm</p>
+        <h1 class="hero-name">
+          <span class="reveal-text" style="--delay:0.25s">Ahmed</span>
+          <span class="reveal-text accent-text" style="--delay:0.4s">El-Weshahy</span>
+        </h1>
+        <p class="hero-role reveal-text" style="--delay:0.55s">
+          <span class="role-tag">&lt;</span>
+          AI Developer &amp; Software Engineer
+          <span class="role-tag">/&gt;</span>
+        </p>
+        <p class="hero-sub reveal-text" style="--delay:0.7s">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Crafting intelligent solutions that bridge the gap between cutting-edge AI research and real-world applications.
+        </p>
+        <div class="hero-btns reveal-text" style="--delay:0.85s">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact"  class="btn btn-outline">Get In Touch</a>
+        </div>
+        <div class="hero-stats reveal-text" style="--delay:1s">
+          <div class="stat-item">
+            <span class="stat-num" data-count="3">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="12">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-count="8">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Image -->
+      <div class="hero-image-wrap reveal-hero-img">
+        <div class="hero-image-ring ring-1"></div>
+        <div class="hero-image-ring ring-2"></div>
+        <div class="hero-image-ring ring-3"></div>
+        <div class="hero-img-container">
+        
+          <div class="hero-img-fallback">
+              <img src="assets/profile.jpg" alt="Ahmed El-Weshahy" class="hero-img" />
+          </div>
+        </div>
+        <div class="hero-badge badge-1">
+          <i data-lucide="cpu"></i> AI Engineer
+        </div>
+        <div class="hero-badge badge-2">
+          <i data-lucide="code-2"></i> Full Stack
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-down-hint" aria-label="Scroll down">
+      <span class="scroll-wheel"></span>
+    </a>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">// 01</span>
+        <h2 class="section-title">About <em>Me</em></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-img-col fade-up" style="--delay:0.1s">
+          <div class="about-img-frame">
+            <img src="assets/profile.jpg" alt="Ahmed El-Weshahy" class="about-img" />
+            <div class="about-img-fallback"><span>AE</span></div>
+            <div class="about-img-decor decor-1"></div>
+            <div class="about-img-decor decor-2"></div>
+          </div>
+        </div>
+
+        <div class="about-text-col fade-up" style="--delay:0.2s">
+          <h3 class="about-sub-title">Passionate about AI &amp; the Future</h3>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+          <p>
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+          <p>
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis.
+          </p>
+
+          <div class="about-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag">Deep Learning</span>
+            <span class="tag">NLP</span>
+            <span class="tag">Web Dev</span>
+          </div>
+
+          <a href="#" class="btn btn-primary" download>Download CV <i data-lucide="download" style="width:15px;height:15px;margin-left:6px"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education" class="section edu-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">// 02</span>
+        <h2 class="section-title">Education</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item fade-up" style="--delay:0.1s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div class="tc-icon"><i data-lucide="graduation-cap"></i></div>
+              <div>
+                <h3 class="tc-title">B.Sc. Artificial Intelligence</h3>
+                <p class="tc-org">Zagazig University — Faculty of Computers & AI</p>
+              </div>
+              <span class="tc-year">2021 – Present</span>
+            </div>
+            <p class="tc-desc">Studying core AI disciplines including machine learning, neural networks, computer vision, and natural language processing. Engaged in research projects applying AI to healthcare and dermatology.</p>
+            <div class="tc-tags">
+              <span class="tag sm">Machine Learning</span>
+              <span class="tag sm">Deep Learning</span>
+              <span class="tag sm">Data Science</span>
+              <span class="tag sm">Algorithms</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item fade-up" style="--delay:0.25s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="tc-header">
+              <div class="tc-icon"><i data-lucide="book-open"></i></div>
+              <div>
+                <h3 class="tc-title">Scientific Secondary School</h3>
+                <p class="tc-org">Lorem Ipsum High School</p>
+              </div>
+              <span class="tc-year">2018 – 2021</span>
+            </div>
+            <p class="tc-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Graduated with honors focusing on mathematics, physics, and computer science fundamentals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience" class="section exp-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">// 03</span>
+        <h2 class="section-title">Work <em>Experience</em></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="exp-cards">
+        <div class="exp-card fade-up" style="--delay:0.1s">
+          <div class="exp-card-header">
+            <div class="exp-logo">GW</div>
+            <div class="exp-meta">
+              <h3 class="exp-role">Software Engineering Intern</h3>
+              <p class="exp-company">Golden Wolf Software</p>
+              <span class="exp-date"><i data-lucide="calendar" style="width:13px;height:13px"></i> June 2023 – Sept 2023</span>
+            </div>
+            <span class="exp-badge">Internship</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Developed and maintained AI-driven features in production-level software applications.</li>
+            <li>Collaborated with cross-functional teams to design scalable backend microservices.</li>
+            <li>Implemented RESTful APIs and integrated machine learning models into the product pipeline.</li>
+            <li>Participated in code reviews, improving code quality and team knowledge sharing.</li>
+          </ul>
+          <div class="exp-stack">
+            <span class="tag sm">Python</span>
+            <span class="tag sm">FastAPI</span>
+            <span class="tag sm">Docker</span>
+            <span class="tag sm">PostgreSQL</span>
+            <span class="tag sm">Git</span>
+          </div>
+        </div>
+
+        <div class="exp-card fade-up" style="--delay:0.2s">
+          <div class="exp-card-header">
+            <div class="exp-logo" style="background:linear-gradient(135deg,#1a3a5c,#0a2540)">FL</div>
+            <div class="exp-meta">
+              <h3 class="exp-role">Freelance AI Developer</h3>
+              <p class="exp-company">Self-Employed</p>
+              <span class="exp-date"><i data-lucide="calendar" style="width:13px;height:13px"></i> 2022 – Present</span>
+            </div>
+            <span class="exp-badge" style="color:#C7B7A3;border-color:#C7B7A388">Freelance</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Built custom AI solutions for clients across healthcare, e-commerce, and fintech domains.</li>
+            <li>Delivered end-to-end machine learning pipelines from data collection to model deployment.</li>
+            <li>Maintained long-term client relationships with repeat engagements and referrals.</li>
+          </ul>
+          <div class="exp-stack">
+            <span class="tag sm">TensorFlow</span>
+            <span class="tag sm">PyTorch</span>
+            <span class="tag sm">React</span>
+            <span class="tag sm">Node.js</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">// 04</span>
+        <h2 class="section-title">Skills &amp; <em>Tools</em></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <!-- AI / ML -->
+        <div class="skill-category fade-up" style="--delay:0.05s">
+          <div class="skill-cat-header">
+            <i data-lucide="brain"></i>
+            <h3>AI &amp; Machine Learning</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>Python</span><span class="skill-pct">92%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>TensorFlow / Keras</span><span class="skill-pct">85%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>PyTorch</span><span class="skill-pct">80%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>Computer Vision (OpenCV)</span><span class="skill-pct">88%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>NLP / Transformers</span><span class="skill-pct">75%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Web Dev -->
+        <div class="skill-category fade-up" style="--delay:0.15s">
+          <div class="skill-cat-header">
+            <i data-lucide="code-2"></i>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>HTML / CSS</span><span class="skill-pct">90%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>JavaScript</span><span class="skill-pct">82%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>React</span><span class="skill-pct">75%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>FastAPI / Node.js</span><span class="skill-pct">78%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category fade-up" style="--delay:0.25s">
+          <div class="skill-cat-header">
+            <i data-lucide="wrench"></i>
+            <h3>Tools &amp; Platforms</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>Git / GitHub</span><span class="skill-pct">90%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>Docker</span><span class="skill-pct">70%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>Linux / Bash</span><span class="skill-pct">80%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-label"><span>PostgreSQL / MongoDB</span><span class="skill-pct">73%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="73"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft skills / bubbles -->
+        <div class="skill-category fade-up" style="--delay:0.35s">
+          <div class="skill-cat-header">
+            <i data-lucide="users"></i>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="soft-skills-bubbles">
+            <span class="bubble">Problem Solving</span>
+            <span class="bubble">Team Leadership</span>
+            <span class="bubble">Communication</span>
+            <span class="bubble">Critical Thinking</span>
+            <span class="bubble">Agile / Scrum</span>
+            <span class="bubble">Research</span>
+            <span class="bubble">Time Management</span>
+            <span class="bubble">Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">// 05</span>
+        <h2 class="section-title">Featured <em>Projects</em></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Main Featured Project -->
+        <div class="project-card project-featured fade-up" style="--delay:0.1s">
+          <div class="project-img">
+            <img src="assets/projects/project1.jpg" alt="AI Dermatology Diagnosis System" class="project-img-real" />
+            <div class="project-img-fallback">
+              <i data-lucide="scan-face" style="width:60px;height:60px;opacity:.3"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-primary sm" target="_blank">Live Demo</a>
+              <a href="#" class="btn btn-outline sm" target="_blank">GitHub</a>
+            </div>
+            <span class="project-feat-badge">Featured</span>
+          </div>
+          <div class="project-info">
+            <div class="project-type">AI · Computer Vision · Healthcare</div>
+            <h3 class="project-title">AI Dermatology Diagnosis System</h3>
+            <p class="project-desc">An advanced deep-learning system for automated skin disease detection and classification. Uses convolutional neural networks trained on medical imaging datasets to provide accurate diagnostic assistance for dermatologists.</p>
+            <div class="project-stack">
+              <span class="tag sm">Python</span>
+              <span class="tag sm">TensorFlow</span>
+              <span class="tag sm">OpenCV</span>
+              <span class="tag sm">FastAPI</span>
+              <span class="tag sm">React</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card fade-up" style="--delay:0.2s">
+          <div class="project-img">
+            <img src="assets/projects/project2.jpg" alt="Intelligent Chatbot Engine" class="project-img-real" />
+            <div class="project-img-fallback">
+              <i data-lucide="message-square-code" style="width:48px;height:48px;opacity:.3"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-primary sm">Demo</a>
+              <a href="#" class="btn btn-outline sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-type">NLP · Chatbot</div>
+            <h3 class="project-title">Intelligent Chatbot Engine</h3>
+            <p class="project-desc">Lorem ipsum dolor sit amet, transformer-based chatbot with intent recognition and context management.</p>
+            <div class="project-stack">
+              <span class="tag sm">PyTorch</span>
+              <span class="tag sm">HuggingFace</span>
+              <span class="tag sm">Flask</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card fade-up" style="--delay:0.3s">
+          <div class="project-img">
+            <img src="assets/projects/project3.jpg" alt="Stock Price Predictor" class="project-img-real" />
+            <div class="project-img-fallback">
+              <i data-lucide="chart-line" style="width:48px;height:48px;opacity:.3"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-primary sm">Demo</a>
+              <a href="#" class="btn btn-outline sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-type">Data Science · Finance</div>
+            <h3 class="project-title">Stock Price Predictor</h3>
+            <p class="project-desc">LSTM-based time series model for predicting stock prices with 85%+ directional accuracy on test data.</p>
+            <div class="project-stack">
+              <span class="tag sm">Python</span>
+              <span class="tag sm">LSTM</span>
+              <span class="tag sm">Pandas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card fade-up" style="--delay:0.4s">
+          <div class="project-img">
+            <img src="assets/projects/project4.jpg" alt="Object Detection Pipeline" class="project-img-real" />
+            <div class="project-img-fallback">
+              <i data-lucide="eye" style="width:48px;height:48px;opacity:.3"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="btn btn-primary sm">Demo</a>
+              <a href="#" class="btn btn-outline sm">GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-type">Computer Vision</div>
+            <h3 class="project-title">Object Detection Pipeline</h3>
+            <p class="project-desc">Real-time object detection using YOLOv8 fine-tuned on custom datasets for industrial inspection.</p>
+            <div class="project-stack">
+              <span class="tag sm">YOLOv8</span>
+              <span class="tag sm">OpenCV</span>
+              <span class="tag sm">FastAPI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section id="testimonials" class="section test-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">// 06</span>
+        <h2 class="section-title">What People <em>Say</em></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="testimonials-slider fade-up" style="--delay:0.1s">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- Card 1 -->
+          <div class="testimonial-card">
+            <div class="test-quote">"</div>
+            <p class="test-text">Ahmed's work on our AI module was exceptional. He delivered beyond expectations, bringing not just technical skill but genuine creative insight into every solution.</p>
+            <div class="test-stars">★★★★★</div>
+            <div class="test-author">
+              <img src="assets/testimonials/person1.jpg" alt="John Doe" class="test-avatar-img" onerror="this.style.display='none'" />
+              <div class="test-avatar-fallback" style="display:none;">JD</div>
+              <div>
+                <div class="test-name">John Doe</div>
+                <div class="test-role">CTO — TechCorp Inc.</div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="testimonial-card">
+            <div class="test-quote">"</div>
+            <p class="test-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Working with Ahmed was a pleasure — professional, communicative, and always delivering on time.</p>
+            <div class="test-stars">★★★★★</div>
+            <div class="test-author">
+              <img src="assets/testimonials/person2.jpg" alt="Sarah Miller" class="test-avatar-img" onerror="this.style.display='none'" />
+              <div class="test-avatar-fallback" style="display:none;">SM</div>
+              <div>
+                <div class="test-name">Sarah Miller</div>
+                <div class="test-role">Product Manager — Golden Wolf</div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="testimonial-card">
+            <div class="test-quote">"</div>
+            <p class="test-text">Brilliant AI developer with deep understanding of computer vision. The dermatology project he built was groundbreaking for our medical imaging team.</p>
+            <div class="test-stars">★★★★★</div>
+            <div class="test-author">
+              <img src="assets/testimonials/person3.jpg" alt="Dr. Rania Hassan" class="test-avatar-img" onerror="this.style.display='none'" />
+              <div class="test-avatar-fallback" style="display:none;">DR</div>
+              <div>
+                <div class="test-name">Dr. Rania Hassan</div>
+                <div class="test-role">Lead Researcher — MedAI Lab</div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="testimonial-card">
+            <div class="test-quote">"</div>
+            <p class="test-text">Ut enim ad minim veniam. Ahmed's code quality and documentation are impeccable. He turned complex AI requirements into elegant, maintainable solutions.</p>
+            <div class="test-stars">★★★★★</div>
+            <div class="test-author">
+              <img src="assets/testimonials/person4.jpg" alt="Kevin Liu" class="test-avatar-img" onerror="this.style.display='none'" />
+              <div class="test-avatar-fallback" style="display:none;">KL</div>
+              <div>
+                <div class="test-name">Kevin Liu</div>
+                <div class="test-role">Senior Dev — Freelance Client</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Previous">
+            <i data-lucide="chevron-left"></i>
+          </button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="Next">
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATES ===================== -->
+  <section id="certificates" class="section cert-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">// 07</span>
+        <h2 class="section-title">Certificates &amp; <em>Awards</em></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="certs-grid">
+        <div class="cert-card fade-up" style="--delay:0.05s" data-cert="0">
+          <div class="cert-inner">
+            <div class="cert-badge-img-wrap">
+              <img src="assets/certificates/cert1.jpg" alt="Machine Learning Specialization" class="cert-img" />
+              <div class="cert-img-fallback">
+                <div class="cert-icon"><i data-lucide="award"></i></div>
+                <span>CERT</span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <h4>Machine Learning Specialization</h4>
+              <span>Coursera · Andrew Ng</span>
+            </div>
+            <div class="cert-zoom"><i data-lucide="zoom-in" style="width:18px;height:18px"></i></div>
+          </div>
+        </div>
+
+        <div class="cert-card fade-up" style="--delay:0.1s" data-cert="1">
+          <div class="cert-inner">
+            <div class="cert-icon"><i data-lucide="award"></i></div>
+            <div class="cert-badge-placeholder">
+              <span>CERT</span>
+            </div>
+            <div class="cert-info">
+              <h4>Deep Learning Specialization</h4>
+              <span>deeplearning.ai</span>
+            </div>
+            <div class="cert-zoom"><i data-lucide="zoom-in" style="width:18px;height:18px"></i></div>
+          </div>
+        </div>
+
+        <div class="cert-card fade-up" style="--delay:0.15s" data-cert="2">
+          <div class="cert-inner">
+            <div class="cert-badge-img-wrap">
+              <img src="assets/certificates/cert3.jpg" alt="TensorFlow Developer Certificate" class="cert-img" />
+              <div class="cert-img-fallback">
+                <div class="cert-icon"><i data-lucide="award"></i></div>
+                <span>CERT</span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <h4>TensorFlow Developer Certificate</h4>
+              <span>Google</span>
+            </div>
+            <div class="cert-zoom"><i data-lucide="zoom-in" style="width:18px;height:18px"></i></div>
+          </div>
+        </div>
+
+        <div class="cert-card fade-up" style="--delay:0.2s" data-cert="3">
+          <div class="cert-inner">
+            <div class="cert-badge-img-wrap">
+              <img src="assets/certificates/cert4.jpg" alt="AWS Cloud Practitioner" class="cert-img" />
+              <div class="cert-img-fallback">
+                <div class="cert-icon"><i data-lucide="award"></i></div>
+                <span>CERT</span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <h4>AWS Cloud Practitioner</h4>
+              <span>Amazon Web Services</span>
+            </div>
+            <div class="cert-zoom"><i data-lucide="zoom-in" style="width:18px;height:18px"></i></div>
+          </div>
+        </div>
+
+        <div class="cert-card fade-up" style="--delay:0.25s" data-cert="4">
+          <div class="cert-inner">
+            <div class="cert-badge-img-wrap">
+              <img src="assets/certificates/cert5.jpg" alt="Computer Vision with PyTorch" class="cert-img" />
+              <div class="cert-img-fallback">
+                <div class="cert-icon"><i data-lucide="award"></i></div>
+                <span>CERT</span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <h4>Computer Vision with PyTorch</h4>
+              <span>Udacity</span>
+            </div>
+            <div class="cert-zoom"><i data-lucide="zoom-in" style="width:18px;height:18px"></i></div>
+          </div>
+        </div>
+
+        <div class="cert-card fade-up" style="--delay:0.3s" data-cert="5">
+          <div class="cert-inner">
+            <div class="cert-badge-img-wrap">
+              <img src="assets/certificates/cert6.jpg" alt="Full Stack Web Development" class="cert-img" />
+              <div class="cert-img-fallback">
+                <div class="cert-icon"><i data-lucide="award"></i></div>
+                <span>CERT</span>
+              </div>
+            </div>
+            <div class="cert-info">
+              <h4>Full Stack Web Development</h4>
+              <span>freeCodeCamp</span>
+            </div>
+            <div class="cert-zoom"><i data-lucide="zoom-in" style="width:18px;height:18px"></i></div>
+          </div>
+        </div>
+badge-img-wrap">
+              <img src="assets/certificates/cert7.jpg" alt="Natural Language Processing" class="cert-img" />
+              <div class="cert-img-fallback">
+                <div class="cert-icon"><i data-lucide="award"></i></div>
+                <span>CERT</span>
+              </diver">
+            <div class="cert-icon"><i data-lucide="award"></i></div>
+            <div class="cert-badge-placeholder">
+              <span>CERT</span>
+            </div>
+            <div class="cert-info">
+              <h4>Natural Language Processing</h4>
+              <span>Coursera</span>
+            </div>
+            <div class="cert-zoom"><i data-lucide="zoom-in" style="width:18px;height:18px"></i></div>
+          </div>
+        </div>
+badge-img-wrap">
+              <img src="assets/certificates/cert8.jpg" alt="Data Engineering with Python" class="cert-img" />
+              <div class="cert-img-fallback">
+                <div class="cert-icon"><i data-lucide="award"></i></div>
+                <span>CERT</span>
+              </diver">
+            <div class="cert-icon"><i data-lucide="award"></i></div>
+            <div class="cert-badge-placeholder">
+              <span>CERT</span>
+            </div>
+            <div class="cert-info">
+              <h4>Data Engineering with Python</h4>
+              <span>DataCamp</span>
+            </div>
+            <div class="cert-zoom"><i data-lucide="zoom-in" style="width:18px;height:18px"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificate Modal -->
+  <div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-label="Certificate detail">
+    <div class="cert-modal-backdrop" id="certModalBackdrop"></div>
+    <div class="cert-modal-content" id="certModalContent">
+      <button class="cert-modal-close" id="certModalClose" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="cert-modal-img-wrap">
+        <div class="cert-modal-placeholder">
+          <i data-lucide="award" style="width:80px;height:80px;opacity:.2"></i>
+        </div>
+      </div>
+      <div class="cert-modal-info">
+        <h3 id="certModalTitle">Certificate Name</h3>
+        <p id="certModalIssuer">Issuer</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">// 08</span>
+        <h2 class="section-title">Get In <em>Touch</em></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <p class="contact-sub fade-up" style="--delay:0.1s">Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+
+      <div class="contact-grid">
+        <div class="contact-links fade-up" style="--delay:0.2s">
+          <a href="https://wa.me/201066994699" target="_blank" class="contact-item whatsapp">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </div>
+            <div class="contact-text">
+              <span class="contact-label">WhatsApp / Phone</span>
+              <span class="contact-val">+20 106 699 4699</span>
+            </div>
+            <div class="contact-arrow"><i data-lucide="arrow-up-right" style="width:18px;height:18px"></i></div>
+          </a>
+
+          <a href="mailto:ahmed@example.com" class="contact-item email">
+            <div class="contact-icon">
+              <i data-lucide="mail"></i>
+            </div>
+            <div class="contact-text">
+              <span class="contact-label">Email</span>
+              <span class="contact-val">ahmed@example.com</span>
+            </div>
+            <div class="contact-arrow"><i data-lucide="arrow-up-right" style="width:18px;height:18px"></i></div>
+          </a>
+
+          <a href="https://linkedin.com/in/ahmed-el-weshahy" target="_blank" class="contact-item linkedin">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </div>
+            <div class="contact-text">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-val">Ahmed El-Weshahy</span>
+            </div>
+            <div class="contact-arrow"><i data-lucide="arrow-up-right" style="width:18px;height:18px"></i></div>
+          </a>
+
+          <a href="https://github.com/ahmed-el-weshahy" target="_blank" class="contact-item github">
+            <div class="contact-icon">
+              <i data-lucide="github"></i>
+            </div>
+            <div class="contact-text">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-val">ahmed-el-weshahy</span>
+            </div>
+            <div class="contact-arrow"><i data-lucide="arrow-up-right" style="width:18px;height:18px"></i></div>
+          </a>
+        </div>
+
+        <!-- Quick message form  -->
+        <div class="contact-form-wrap fade-up" style="--delay:0.3s">
+          <h3 class="form-title">Send a Message</h3>
+          <div class="contact-form">
+            <div class="form-group">
+              <input type="text" id="formName" class="form-input" placeholder=" " autocomplete="off" />
+              <label for="formName" class="form-label">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="formEmail" class="form-input" placeholder=" " autocomplete="off" />
+              <label for="formEmail" class="form-label">Email Address</label>
+            </div>
+            <div class="form-group">
+              <textarea id="formMsg" class="form-input form-textarea" placeholder=" " rows="4"></textarea>
+              <label for="formMsg" class="form-label">Message</label>
+            </div>
+            <button class="btn btn-primary full-width" id="formSubmit">
+              Send Message <i data-lucide="send" style="width:15px;height:15px;margin-left:6px"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-name">Ahmed El-Weshahy</p>
+      <p class="footer-copy">Crafted with ♥ in Egypt · <span id="footerYear"></span></p>
+      <div class="footer-socials">
+        <a href="https://github.com/ahmed-el-weshahy" target="_blank" aria-label="GitHub"><i data-lucide="github"></i></a>
+        <a href="https://linkedin.com/in/ahmed-el-weshahy" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://wa.me/201066994699" target="_blank" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i data-lucide="chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
